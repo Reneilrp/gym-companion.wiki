@@ -4,6 +4,7 @@ Gym Companion is an **offline-first** mobile gym tracker and smart workout guide
 
 ### Wiki Pages
 - **[[Roadmap]]** — Current MVP status, Play Store release milestones, and future feature implementation plan.
+- **[[Optimizations]]** — Prioritized Feature and UI/UX optimizations checklist for upcoming iterations.
 
 ### Core Architecture at a Glance
 - **Offline Core (Play Store Paid App):** Local SQLite storage, 36+ seeded exercises, deterministic calorie- & split-aware recommendations, User-in-Command custom builder, and a drift-free rest timer.
